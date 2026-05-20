@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #1f2933;
+  background: #f7f8fa;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+html {
+  font-size: 14px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f7f8fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+*:focus-visible {
+  outline: 2px solid rgba(37, 99, 235, 0.22);
+  outline-offset: 1px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+@layer components {
+  .app-card {
+    @apply rounded-[10px] border border-border bg-surface shadow-card;
+  }
+
+  .app-section-title {
+    @apply text-[18px] font-semibold text-text-primary;
+  }
+
+  .app-page-title {
+    @apply text-[24px] font-semibold text-text-primary;
+  }
+
+  .form-control {
+    @apply h-10 w-full rounded-lg border border-border bg-surface px-3 text-[14px] text-text-primary transition placeholder:text-text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/10;
+  }
+
+  .form-textarea {
+    @apply w-full rounded-lg border border-border bg-surface px-3 py-2.5 text-[14px] text-text-primary transition placeholder:text-text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/10;
+  }
+
+  .table-shell {
+    @apply overflow-hidden rounded-[10px] border border-border bg-surface;
+  }
+
+  .table-base {
+    @apply min-w-full border-collapse text-[13px] text-text-primary;
+  }
+
+  .table-base thead tr {
+    @apply bg-table-header;
+  }
+
+  .table-base th {
+    @apply px-4 py-3 text-left text-[12px] font-medium text-text-secondary;
+  }
+
+  .table-base td {
+    @apply border-t border-border px-4 py-3 align-middle text-[13px];
+  }
+
+  .table-row-hover {
+    @apply hover:bg-slate-50;
+  }
+}
